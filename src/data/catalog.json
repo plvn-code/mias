@@ -1,0 +1,2894 @@
+{
+ "products": [
+  {
+   "slug": "cherevyky-spice",
+   "cat": "boots",
+   "fabric": "leather",
+   "name": {
+    "ru": "Високі черевики Spice"
+   },
+   "price": 4900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Високі шкіряні черевики на шнурівці в красивому шоколадному кольорі: квадратний носок і акуратна, але не слизька підошва."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Під замовлення пошиємо з утеплювачем або додамо теплу устілку"
+    },
+    {
+     "ru": "Квадратний носок"
+    },
+    {
+     "ru": "Підошва, стійка до морозу й ожеледі"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколадний"
+     },
+     "hex": "#3d2a22",
+     "photos": [
+      "Df2LefvjEou_2",
+      "DUU5pYcjOmQ_3",
+      "Df2LefvjEou_1",
+      "Df2LefvjEou_0",
+      "DUU5pYcjOmQ_0",
+      "DSUJcvYDNpU_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Df2LefvjEou_2",
+    "DUU5pYcjOmQ_3",
+    "Df2LefvjEou_1",
+    "Df2LefvjEou_0",
+    "DUU5pYcjOmQ_0",
+    "DSUJcvYDNpU_2"
+   ],
+   "source": "Df2LefvjEou",
+   "date": "2026-11-17",
+   "isNew": true
+  },
+  {
+   "slug": "choboty-hailey",
+   "cat": "boots",
+   "fabric": "leather",
+   "name": {
+    "ru": "Високі чоботи Hailey"
+   },
+   "price": 7500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Високі чоботи з особливо мʼякої та приємної на дотик шкіри, з квадратним носком і чіткими контурами."
+   },
+   "details": [
+    {
+     "ru": "Верх — дуже мʼяка натуральна шкіра"
+    },
+    {
+     "ru": "Шкіряний підклад + тепла устілка з натурального хутра"
+    },
+    {
+     "ru": "Можемо пошити з утепленням"
+    },
+    {
+     "ru": "Квадратний носок"
+    },
+    {
+     "ru": "Повномірні"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DSZcxPDjCnO_4",
+      "DSZcxPDjCnO_1",
+      "DUPz5vJDMfk_2",
+      "DSZcxPDjCnO_0",
+      "DUPz5vJDMfk_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DSZcxPDjCnO_4",
+    "DSZcxPDjCnO_1",
+    "DUPz5vJDMfk_2",
+    "DSZcxPDjCnO_0",
+    "DUPz5vJDMfk_0"
+   ],
+   "source": "DSZcxPDjCnO",
+   "date": "2026-02-02",
+   "isNew": true
+  },
+  {
+   "slug": "cherevyky-diana",
+   "cat": "boots",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Черевики Diana"
+   },
+   "price": 4750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Теплі черевики на шнурівці з поєднанням шкіри та замші, на підошві з надійним протектором — до −10°."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра і замша"
+    },
+    {
+     "ru": "Підклад — байка + устілка з хутра (до −10°)"
+    },
+    {
+     "ru": "Підошва з надійним протектором"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливково-зелений"
+     },
+     "hex": "#56603f",
+     "photos": [
+      "DUAQNeZDJjI_0",
+      "DTuiJlQjLUb_5",
+      "DQ6G0PzjExA_4",
+      "DUAQNeZDJjI_2",
+      "DUAQNeZDJjI_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DTuiJlQjLUb_3",
+      "DQ6G0PzjExA_0",
+      "DUAQNeZDJjI_3",
+      "DTuiJlQjLUb_0",
+      "DQ6G0PzjExA_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DUAQNeZDJjI_0",
+    "DTuiJlQjLUb_5",
+    "DQ6G0PzjExA_4",
+    "DUAQNeZDJjI_2",
+    "DUAQNeZDJjI_1",
+    "DTuiJlQjLUb_3",
+    "DQ6G0PzjExA_0",
+    "DUAQNeZDJjI_3",
+    "DTuiJlQjLUb_0",
+    "DQ6G0PzjExA_2"
+   ],
+   "source": "DUAQNeZDJjI",
+   "date": "2026-01-27",
+   "isNew": true
+  },
+  {
+   "slug": "cherevyky-adriana",
+   "cat": "boots",
+   "fabric": "leather",
+   "name": {
+    "ru": "Високі черевики Adriana"
+   },
+   "price": 4850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Високі шкіряні черевики на шнурівці з високою грубою підошвою — для теплих і сміливих осінньо-зимових образів."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра"
+    },
+    {
+     "ru": "Підклад — штучна вовна (байка)"
+    },
+    {
+     "ru": "Устілка з натурального хутра"
+    },
+    {
+     "ru": "Висока груба підошва"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DRyuQSVDLoM_3",
+      "DRyuQSVDLoM_1",
+      "DQleh9VDP0n_1",
+      "DRyuQSVDLoM_0",
+      "DQleh9VDP0n_2"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#e9e2d3",
+     "photos": [
+      "DRyuQSVDLoM_6",
+      "DQleh9VDP0n_5",
+      "DROu7_GjJRg_0",
+      "DRyuQSVDLoM_5",
+      "DQleh9VDP0n_6"
+     ]
+    }
+   ],
+   "photos": [
+    "DRyuQSVDLoM_3",
+    "DRyuQSVDLoM_1",
+    "DQleh9VDP0n_1",
+    "DRyuQSVDLoM_0",
+    "DQleh9VDP0n_2",
+    "DRyuQSVDLoM_6",
+    "DQleh9VDP0n_5",
+    "DROu7_GjJRg_0",
+    "DRyuQSVDLoM_5",
+    "DQleh9VDP0n_6"
+   ],
+   "source": "DRyuQSVDLoM",
+   "date": "2025-12-03",
+   "isNew": false
+  },
+  {
+   "slug": "kaptsi-solya",
+   "cat": "boots",
+   "fabric": "suede",
+   "name": {
+    "ru": "Теплі капці Solya"
+   },
+   "price": 4490,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Теплі, неймовірно мʼякі й зручні капці із замші на натуральній овчині — повномірна колодка з широким круглим носиком."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна замша"
+    },
+    {
+     "ru": "Підклад і устілка — густа натуральна овчина"
+    },
+    {
+     "ru": "Повномірна зручна колодка"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "powder",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#9c8a7d",
+     "photos": [
+      "DQvypJzDNly_1",
+      "DQLi_M0DHuu_3",
+      "DQLi_M0DHuu_0",
+      "DQvypJzDNly_2"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#7b4a26",
+     "photos": [
+      "DSCYqUkDP6A_3",
+      "DQvypJzDNly_4",
+      "DQLi_M0DHuu_5",
+      "DSCYqUkDP6A_4"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DSCYqUkDP6A_0",
+      "DQvypJzDNly_7",
+      "DSCYqUkDP6A_2",
+      "DSCYqUkDP6A_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DQvypJzDNly_1",
+    "DQLi_M0DHuu_3",
+    "DQLi_M0DHuu_0",
+    "DQvypJzDNly_2",
+    "DSCYqUkDP6A_3",
+    "DQvypJzDNly_4",
+    "DQLi_M0DHuu_5",
+    "DSCYqUkDP6A_4",
+    "DSCYqUkDP6A_0",
+    "DQvypJzDNly_7",
+    "DSCYqUkDP6A_2",
+    "DSCYqUkDP6A_1"
+   ],
+   "source": "DSCYqUkDP6A",
+   "date": "2025-12-09",
+   "isNew": false
+  },
+  {
+   "slug": "lofery-melony",
+   "cat": "loafers",
+   "fabric": "suede",
+   "name": {
+    "ru": "Лофери Melony"
+   },
+   "price": 3850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Абсолютний хіт MIAS: мʼякі, зручні, анатомічні лофери з натуральної замші на гнучкій мʼякій підошві."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Гнучка мʼяка підошва"
+    },
+    {
+     "ru": "Анатомічна форма носка"
+    },
+    {
+     "ru": "Злегка більшомірять — гарно сідають на стандартну та повнішу ногу"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,2 см · 37 — 24,7 см · 38 — 25,2 см · 39 — 25,7 см · 40 — 26,2 см · 41 — 26,7 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "camel",
+     "name": {
+      "ru": "Карамель"
+     },
+     "hex": "#b0804a",
+     "photos": [
+      "Ddya-p0DJQb_0",
+      "Ddya-p0DJQb_1",
+      "Ddya-p0DJQb_2",
+      "Ddya-p0DJQb_3"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордово-червоний"
+     },
+     "hex": "#7a1a2a",
+     "photos": [
+      "DYBwF7kDOMo_0",
+      "DYBwF7kDOMo_1",
+      "DdJPFLaDJc3_0",
+      "DW54AC5jDP0_1",
+      "DdJPFLaDJc3_1"
+     ]
+    },
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3a2620",
+     "photos": [
+      "DYBwF7kDOMo_3",
+      "DYBwF7kDOMo_4",
+      "DdJPFLaDJc3_3",
+      "DW54AC5jDP0_3"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#6b5d2c",
+     "photos": [
+      "DdJPFLaDJc3_6",
+      "DYBwF7kDOMo_6",
+      "DW54AC5jDP0_6",
+      "DdJPFLaDJc3_8"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddya-p0DJQb_0",
+    "Ddya-p0DJQb_1",
+    "Ddya-p0DJQb_2",
+    "Ddya-p0DJQb_3",
+    "DYBwF7kDOMo_0",
+    "DYBwF7kDOMo_1",
+    "DdJPFLaDJc3_0",
+    "DW54AC5jDP0_1",
+    "DdJPFLaDJc3_1",
+    "DYBwF7kDOMo_3",
+    "DYBwF7kDOMo_4",
+    "DdJPFLaDJc3_3",
+    "DW54AC5jDP0_3",
+    "DdJPFLaDJc3_6",
+    "DYBwF7kDOMo_6",
+    "DW54AC5jDP0_6",
+    "DdJPFLaDJc3_8"
+   ],
+   "source": "Ddya-p0DJQb",
+   "date": "2026-09-27",
+   "isNew": true
+  },
+  {
+   "slug": "tufli-andy",
+   "cat": "loafers",
+   "fabric": "patent",
+   "name": {
+    "ru": "Туфлі Andy"
+   },
+   "price": 4300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Туфлі-дербі на шнурівці, де поєднуються гладенька шкіра, лак і велюр. Анатомічна форма носка — зручно з першого дня."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра, лак і велюр"
+    },
+    {
+     "ru": "Підклад — шкіра"
+    },
+    {
+     "ru": "Анатомічна форма носка"
+    },
+    {
+     "ru": "Під замовлення пошиємо в інших кольорах і фактурах (+10%)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Total black"
+     },
+     "hex": "#111111",
+     "photos": [
+      "DJTViT0NJFg_0",
+      "DdixK7IDLZb_4",
+      "DdixK7IDLZb_3",
+      "DJTViT0NJFg_1",
+      "DdixK7IDLZb_0"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий з лаком"
+     },
+     "hex": "#b9a38c",
+     "photos": [
+      "DdixK7IDLZb_5",
+      "DdixK7IDLZb_6",
+      "DdixK7IDLZb_7"
+     ]
+    }
+   ],
+   "photos": [
+    "DJTViT0NJFg_0",
+    "DdixK7IDLZb_4",
+    "DdixK7IDLZb_3",
+    "DJTViT0NJFg_1",
+    "DdixK7IDLZb_0",
+    "DdixK7IDLZb_5",
+    "DdixK7IDLZb_6",
+    "DdixK7IDLZb_7"
+   ],
+   "source": "DdixK7IDLZb",
+   "date": "2026-09-21",
+   "isNew": true
+  },
+  {
+   "slug": "lofery-leo",
+   "cat": "loafers",
+   "fabric": "pony",
+   "name": {
+    "ru": "Лофери Leo"
+   },
+   "price": 3490,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Повномірні й зручні лофери з гладенької шкіри з анімалістичною вставкою з хутра поні."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра і хутро"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Анатомічна форма носка"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red-leo",
+     "name": {
+      "ru": "Червоний лео"
+     },
+     "hex": "#b0331f",
+     "photos": [
+      "DIA66jAtN1E_0",
+      "DIA66jAtN1E_2",
+      "DIA66jAtN1E_1"
+     ]
+    },
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Класичний лео"
+     },
+     "hex": "#a7783f",
+     "photos": [
+      "DIA66jAtN1E_3",
+      "DIA66jAtN1E_4",
+      "DGzwID8tNBs_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DIA66jAtN1E_0",
+    "DIA66jAtN1E_2",
+    "DIA66jAtN1E_1",
+    "DIA66jAtN1E_3",
+    "DIA66jAtN1E_4",
+    "DGzwID8tNBs_0"
+   ],
+   "source": "DIA66jAtN1E",
+   "date": "2025-04-04",
+   "isNew": false
+  },
+  {
+   "slug": "derby-sandra",
+   "cat": "loafers",
+   "fabric": "patent",
+   "name": {
+    "ru": "Дербі Sandra"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Яскраві дербі з велюру кольору фуксії з лаковим носком на високій підошві — акцент для будь-якого образу."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральний лак і велюр"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Висока підошва — 5 см у найвищому місці"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 23,8 см · 37 — 24,3 см · 38 — 24,8 см · 39 — 25,3 см · 40 — 25,8 см · 41 — 26,3 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "fuchsia",
+     "name": {
+      "ru": "Фуксія"
+     },
+     "hex": "#b0248f",
+     "photos": [
+      "DIx0GXaN9Z__0",
+      "DIx0GXaN9Z__1",
+      "DIx0GXaN9Z__3",
+      "DG46mwiNK6X_0",
+      "DIx0GXaN9Z__4"
+     ]
+    }
+   ],
+   "photos": [
+    "DIx0GXaN9Z__0",
+    "DIx0GXaN9Z__1",
+    "DIx0GXaN9Z__3",
+    "DG46mwiNK6X_0",
+    "DIx0GXaN9Z__4"
+   ],
+   "source": "DIx0GXaN9Z_",
+   "date": "2025-04-23",
+   "isNew": false
+  },
+  {
+   "slug": "derby-naomi",
+   "cat": "loafers",
+   "fabric": "leather",
+   "name": {
+    "ru": "Дербі Naomi"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Двоколірні шкіряні дербі на супер легкій підошві з EVA."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Супер легка підошва з EVA"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 23,8 см · 37 — 24,3 см · 38 — 24,8 см · 39 — 25,3 см · 40 — 25,8 см · 41 — 26,3 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive-black",
+     "name": {
+      "ru": "Оливковий з чорним"
+     },
+     "hex": "#b8b393",
+     "photos": [
+      "DHFtw3KN9xB_0",
+      "DHFtw3KN9xB_1",
+      "DHFtw3KN9xB_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DHFtw3KN9xB_0",
+    "DHFtw3KN9xB_1",
+    "DHFtw3KN9xB_2"
+   ],
+   "source": "DHFtw3KN9xB",
+   "date": "2025-03-12",
+   "isNew": false
+  },
+  {
+   "slug": "baletky-mary",
+   "cat": "flats",
+   "fabric": "leather",
+   "name": {
+    "ru": "Балетки Mary"
+   },
+   "price": 3850,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Мʼякі й легкі балетки з квадратним мисом і ремінцем на пряжці — у гладенькій наппі або розкішному велюрі."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра (гладенька наппа або велюр)"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Квадратний мис"
+    },
+    {
+     "ru": "Кольори: лео, чорні та шоколадні"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 23,8 см · 37 — 24,3 см · 38 — 24,8 см · 39 — 25,3 см · 40 — 25,8 см · 41 — 26,3 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Лео"
+     },
+     "hex": "#a7865a",
+     "photos": [
+      "DdTM_QejEe4_3",
+      "DdTM_QejEe4_1",
+      "Dd0rJhlDKiG_5",
+      "DXoFDiXDK6x_2",
+      "DWo9tLbjIUa_3"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dd0rJhlDKiG_2",
+      "Dd0rJhlDKiG_7",
+      "Dd0rJhlDKiG_1",
+      "DdTM_QejEe4_5",
+      "Dd0rJhlDKiG_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DdTM_QejEe4_3",
+    "DdTM_QejEe4_1",
+    "Dd0rJhlDKiG_5",
+    "DXoFDiXDK6x_2",
+    "DWo9tLbjIUa_3",
+    "Dd0rJhlDKiG_2",
+    "Dd0rJhlDKiG_7",
+    "Dd0rJhlDKiG_1",
+    "DdTM_QejEe4_5",
+    "Dd0rJhlDKiG_0"
+   ],
+   "source": "Dd0rJhlDKiG",
+   "date": "2026-09-28",
+   "isNew": true
+  },
+  {
+   "slug": "mary-jane-kitty",
+   "cat": "flats",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Мері джейн Kitty"
+   },
+   "price": 3800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Туфлі мері джейн із замші з перехресними ремінцями: повномірна, дуже зручна колодка і круглий широкий мис."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра та замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Повномірна і дуже зручна колодка"
+    },
+    {
+     "ru": "Круглий широкий мис"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі чи матеріалі (+10%)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "cognac",
+     "name": {
+      "ru": "Коньячний"
+     },
+     "hex": "#8a4a22",
+     "photos": [
+      "DdGN0E7jFU4_0",
+      "DdGN0E7jFU4_2",
+      "DdGN0E7jFU4_1",
+      "DZ6nzPxjA2d_5",
+      "DdGN0E7jFU4_3"
+     ]
+    },
+    {
+     "id": "plum",
+     "name": {
+      "ru": "Темна слива"
+     },
+     "hex": "#3a2430",
+     "photos": [
+      "Dc00svHDOxF_0",
+      "Dc00svHDOxF_3",
+      "Dc00svHDOxF_2",
+      "DZ6nzPxjA2d_1",
+      "Dc00svHDOxF_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DdGN0E7jFU4_0",
+    "DdGN0E7jFU4_2",
+    "DdGN0E7jFU4_1",
+    "DZ6nzPxjA2d_5",
+    "DdGN0E7jFU4_3",
+    "Dc00svHDOxF_0",
+    "Dc00svHDOxF_3",
+    "Dc00svHDOxF_2",
+    "DZ6nzPxjA2d_1",
+    "Dc00svHDOxF_1"
+   ],
+   "source": "DdGN0E7jFU4",
+   "date": "2026-09-10",
+   "isNew": true
+  },
+  {
+   "slug": "mary-jane-amelie",
+   "cat": "flats",
+   "fabric": "patent",
+   "name": {
+    "ru": "Туфлі Amelie"
+   },
+   "price": 3700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Двоколірні туфлі з ремінцем на щиколотці та лаковим носком. Повномірна колодка й анатомічна форма носка."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра (гладенька, ворсова або лакована — залежно від кольору)"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Повномірна і дуже зручна колодка"
+    },
+    {
+     "ru": "Анатомічна форма носка"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10%)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "nude",
+     "name": {
+      "ru": "Нюд з чорним"
+     },
+     "hex": "#d8b9a4",
+     "photos": [
+      "DJ3gnIctHe7_0",
+      "DVdrkRejIp-_0",
+      "DJ3gnIctHe7_1",
+      "DIk5i7NtcSc_1",
+      "DZnf3L2jDmH_4"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий з чорним"
+     },
+     "hex": "#5d6b45",
+     "photos": [
+      "DVdrkRejIp-_3",
+      "DZnf3L2jDmH_0",
+      "DZnf3L2jDmH_1",
+      "DVdrkRejIp-_4",
+      "DWWkIqlDKmo_4"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний з чорним"
+     },
+     "hex": "#b3202a",
+     "photos": [
+      "DJ3gnIctHe7_3",
+      "DWWkIqlDKmo_6"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій з чорним"
+     },
+     "hex": "#1f33a8",
+     "photos": [
+      "DJ3gnIctHe7_4",
+      "DWWkIqlDKmo_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DJ3gnIctHe7_0",
+    "DVdrkRejIp-_0",
+    "DJ3gnIctHe7_1",
+    "DIk5i7NtcSc_1",
+    "DZnf3L2jDmH_4",
+    "DVdrkRejIp-_3",
+    "DZnf3L2jDmH_0",
+    "DZnf3L2jDmH_1",
+    "DVdrkRejIp-_4",
+    "DWWkIqlDKmo_4",
+    "DJ3gnIctHe7_3",
+    "DWWkIqlDKmo_6",
+    "DJ3gnIctHe7_4",
+    "DWWkIqlDKmo_5"
+   ],
+   "source": "DZnf3L2jDmH",
+   "date": "2026-06-15",
+   "isNew": false
+  },
+  {
+   "slug": "mary-jane-taira",
+   "cat": "flats",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Мері джейн Taira"
+   },
+   "price": 3750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Чорні мері джейн з ремінцем довкола щиколотки на повномірній, дуже зручній колодці з круглим широким мисом."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра та замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Круглий широкий мис"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі чи матеріалі (+10%)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DVsrv_njPDC_0",
+      "DVsrv_njPDC_2",
+      "DVsrv_njPDC_3",
+      "DVsrv_njPDC_1",
+      "DO5krwsjGzo_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DVsrv_njPDC_0",
+    "DVsrv_njPDC_2",
+    "DVsrv_njPDC_3",
+    "DVsrv_njPDC_1",
+    "DO5krwsjGzo_2"
+   ],
+   "source": "DVsrv_njPDC",
+   "date": "2026-03-10",
+   "isNew": false
+  },
+  {
+   "slug": "baletky-milly",
+   "cat": "flats",
+   "fabric": "pony",
+   "name": {
+    "ru": "Балетки Milly"
+   },
+   "price": 3650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Двоколірні балетки з квадратним носочком: мʼяка шкіра в поєднанні з шкірою з ворсом («хутро поні»)."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна мʼяка шкіра і хутро поні"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Квадратний мис"
+    },
+    {
+     "ru": "Мʼякі і легкі"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 23,8 см · 37 — 24,3 см · 38 — 24,8 см · 39 — 25,3 см · 40 — 25,8 см · 41 — 26,3 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Чорний з лео"
+     },
+     "hex": "#8b6a45",
+     "photos": [
+      "DHu4ZBstnuO_2",
+      "DHu4ZBstnuO_0",
+      "DHu4ZBstnuO_1"
+     ]
+    },
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5e1a22",
+     "photos": [
+      "DILKklgNq28_1",
+      "DILKklgNq28_0",
+      "DILKklgNq28_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DHu4ZBstnuO_2",
+    "DHu4ZBstnuO_0",
+    "DHu4ZBstnuO_1",
+    "DILKklgNq28_1",
+    "DILKklgNq28_0",
+    "DILKklgNq28_2"
+   ],
+   "source": "DIdLnhCtqk8",
+   "date": "2025-05-08",
+   "isNew": false
+  },
+  {
+   "slug": "chovnyky-amore",
+   "cat": "heels",
+   "fabric": "leather",
+   "name": {
+    "ru": "Човники Amore"
+   },
+   "price": 4300,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Човники з мʼякої шкіри на підборах 4 см: красивий виріз і видовжений загострений носочок."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна мʼяка шкіра"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Висота підборів — 4 см"
+    },
+    {
+     "ru": "Під замовлення пошиємо практично в будь-якому кольорі"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "nude",
+     "name": {
+      "ru": "Нюдовий"
+     },
+     "hex": "#c9a888",
+     "photos": [
+      "Dd3FqWXjA0-_0",
+      "Dd3FqWXjA0-_2",
+      "Dds6yRjDF5Q_3",
+      "Dd3FqWXjA0-_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dds6yRjDF5Q_1",
+      "Dds6yRjDF5Q_0",
+      "Dd3FqWXjA0-_4",
+      "Dds6yRjDF5Q_2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd3FqWXjA0-_0",
+    "Dd3FqWXjA0-_2",
+    "Dds6yRjDF5Q_3",
+    "Dd3FqWXjA0-_1",
+    "Dds6yRjDF5Q_1",
+    "Dds6yRjDF5Q_0",
+    "Dd3FqWXjA0-_4",
+    "Dds6yRjDF5Q_2"
+   ],
+   "source": "Dd3FqWXjA0-",
+   "date": "2026-09-29",
+   "isNew": true
+  },
+  {
+   "slug": "slingbeky-amo",
+   "cat": "heels",
+   "fabric": "leather",
+   "name": {
+    "ru": "Слінгбеки Amo"
+   },
+   "price": 4100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Слінгбеки на підборах 4 см з видовженим носочком — у гладенькій наппі, мʼякому лаку або леопардовому велюрі."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра (велюр, лак або гладенька наппа)"
+    },
+    {
+     "ru": "Висота підборів — 4 см"
+    },
+    {
+     "ru": "Красивий виріз і видовжений загострений носочок"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "butter",
+     "name": {
+      "ru": "Вершково-жовтий"
+     },
+     "hex": "#eadb86",
+     "photos": [
+      "DKmbCMYNHXb_1",
+      "DYeYksVjLvI_0",
+      "DYeYksVjLvI_1",
+      "DKmbCMYNHXb_0",
+      "DVvDpbDjPs9_1"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DVvDpbDjPs9_2",
+      "DYeYksVjLvI_2",
+      "DYeYksVjLvI_3",
+      "DW3KacgDNbs_2",
+      "DVvDpbDjPs9_5"
+     ]
+    },
+    {
+     "id": "leo",
+     "name": {
+      "ru": "Лео"
+     },
+     "hex": "#9a7448",
+     "photos": [
+      "DYeYksVjLvI_4",
+      "DYeYksVjLvI_5",
+      "DVvDpbDjPs9_6",
+      "DWDwoIgjLJw_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DKmbCMYNHXb_1",
+    "DYeYksVjLvI_0",
+    "DYeYksVjLvI_1",
+    "DKmbCMYNHXb_0",
+    "DVvDpbDjPs9_1",
+    "DVvDpbDjPs9_2",
+    "DYeYksVjLvI_2",
+    "DYeYksVjLvI_3",
+    "DW3KacgDNbs_2",
+    "DVvDpbDjPs9_5",
+    "DYeYksVjLvI_4",
+    "DYeYksVjLvI_5",
+    "DVvDpbDjPs9_6",
+    "DWDwoIgjLJw_0"
+   ],
+   "source": "DYeYksVjLvI",
+   "date": "2026-05-18",
+   "isNew": false
+  },
+  {
+   "slug": "krosivky-emily",
+   "cat": "sneakers",
+   "fabric": "suede",
+   "name": {
+    "ru": "Кросівки Emily"
+   },
+   "price": 4100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Замшеві кросівки на гнучкій тонкій підошві медового кольору — з акцентною кольоровою шнурівкою на ваш вибір."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка для зручності"
+    },
+    {
+     "ru": "Гнучка тонка підошва медового кольору"
+    },
+    {
+     "ru": "Акцентні шнурки на вибір: бордо, сині, смарагдові, зелені"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#6a5e2e",
+     "photos": [
+      "DXJHGtRDFeH_0",
+      "DXJHGtRDFeH_1",
+      "DQbfHRrDGDL_8",
+      "DdvmAgLjHXT_5"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#7a4a24",
+     "photos": [
+      "DXJHGtRDFeH_3",
+      "DXJHGtRDFeH_4",
+      "DdvmAgLjHXT_3",
+      "DXJHGtRDFeH_5"
+     ]
+    },
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#c2a27a",
+     "photos": [
+      "DQbfHRrDGDL_2",
+      "DQbfHRrDGDL_3",
+      "DQbfHRrDGDL_1",
+      "DXJHGtRDFeH_7",
+      "DdvmAgLjHXT_1"
+     ]
+    }
+   ],
+   "photos": [
+    "DXJHGtRDFeH_0",
+    "DXJHGtRDFeH_1",
+    "DQbfHRrDGDL_8",
+    "DdvmAgLjHXT_5",
+    "DXJHGtRDFeH_3",
+    "DXJHGtRDFeH_4",
+    "DdvmAgLjHXT_3",
+    "DXJHGtRDFeH_5",
+    "DQbfHRrDGDL_2",
+    "DQbfHRrDGDL_3",
+    "DQbfHRrDGDL_1",
+    "DXJHGtRDFeH_7",
+    "DdvmAgLjHXT_1"
+   ],
+   "source": "DdvmAgLjHXT",
+   "date": "2026-09-26",
+   "isNew": true
+  },
+  {
+   "slug": "kedy-may",
+   "cat": "sneakers",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Кеди May"
+   },
+   "price": 3800,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Ретро-кеди із замші та шкіри на мʼякій устілці з латексом — великий вибір кольорів і фактур."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра і замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка з латексом"
+    },
+    {
+     "ru": "Під замовлення пошиємо до 45 розміру"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "orange",
+     "name": {
+      "ru": "Помаранчевий"
+     },
+     "hex": "#d2561c",
+     "photos": [
+      "DXdwj-pjAoD_1",
+      "DXdwj-pjAoD_0",
+      "DINt5SitLuD_2",
+      "DVxpEL3DATN_4"
+     ]
+    },
+    {
+     "id": "fuchsia",
+     "name": {
+      "ru": "Фуксія"
+     },
+     "hex": "#c21d7a",
+     "photos": [
+      "DVxpEL3DATN_1",
+      "DXdwj-pjAoD_3",
+      "DVxpEL3DATN_0",
+      "DINt5SitLuD_0"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#3d5584",
+     "photos": [
+      "DXdwj-pjAoD_5",
+      "DXdwj-pjAoD_4",
+      "DVxpEL3DATN_2"
+     ]
+    },
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений з лео"
+     },
+     "hex": "#1c7a4a",
+     "photos": [
+      "DINt5SitLuD_4",
+      "DXdwj-pjAoD_7",
+      "DXdwj-pjAoD_6"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий з чорним"
+     },
+     "hex": "#ece8e1",
+     "photos": [
+      "DXdwj-pjAoD_8",
+      "DXdwj-pjAoD_9",
+      "DVxpEL3DATN_7"
+     ]
+    },
+    {
+     "id": "powder",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#d9b8ad",
+     "photos": [
+      "DXdwj-pjAoD_10",
+      "DINt5SitLuD_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DXdwj-pjAoD_1",
+    "DXdwj-pjAoD_0",
+    "DINt5SitLuD_2",
+    "DVxpEL3DATN_4",
+    "DVxpEL3DATN_1",
+    "DXdwj-pjAoD_3",
+    "DVxpEL3DATN_0",
+    "DINt5SitLuD_0",
+    "DXdwj-pjAoD_5",
+    "DXdwj-pjAoD_4",
+    "DVxpEL3DATN_2",
+    "DINt5SitLuD_4",
+    "DXdwj-pjAoD_7",
+    "DXdwj-pjAoD_6",
+    "DXdwj-pjAoD_8",
+    "DXdwj-pjAoD_9",
+    "DVxpEL3DATN_7",
+    "DXdwj-pjAoD_10",
+    "DINt5SitLuD_3"
+   ],
+   "source": "DXdwj-pjAoD",
+   "date": "2026-04-23",
+   "isNew": false
+  },
+  {
+   "slug": "kedy-street",
+   "cat": "sneakers",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Кеди Street"
+   },
+   "price": 3900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Шкіряні кеди із замшевими вставками на устілці з латексом memory foam — для максимальної зручності."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра і замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка з латексом memory foam"
+    },
+    {
+     "ru": "Під замовлення пошиємо до 45 розміру"
+    },
+    {
+     "ru": "Гарантія 6 місяців, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white-orange",
+     "name": {
+      "ru": "Білий з помаранчевим"
+     },
+     "hex": "#e7d3bd",
+     "photos": [
+      "DWTOKE6jBmz_0",
+      "DWTOKE6jBmz_1",
+      "DWTOKE6jBmz_2",
+      "DVX6fZZDKsh_3",
+      "DVX6fZZDKsh_2"
+     ]
+    },
+    {
+     "id": "mauve",
+     "name": {
+      "ru": "Пудровий з лео"
+     },
+     "hex": "#a27f7a",
+     "photos": [
+      "DVX6fZZDKsh_0",
+      "DVX6fZZDKsh_1",
+      "DWTOKE6jBmz_4",
+      "DG2auqKNHqG_1",
+      "DWTOKE6jBmz_3"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Білий із сірим"
+     },
+     "hex": "#5d6270",
+     "photos": [
+      "DWTOKE6jBmz_5",
+      "DVX6fZZDKsh_4",
+      "DG2auqKNHqG_5",
+      "DVX6fZZDKsh_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DWTOKE6jBmz_0",
+    "DWTOKE6jBmz_1",
+    "DWTOKE6jBmz_2",
+    "DVX6fZZDKsh_3",
+    "DVX6fZZDKsh_2",
+    "DVX6fZZDKsh_0",
+    "DVX6fZZDKsh_1",
+    "DWTOKE6jBmz_4",
+    "DG2auqKNHqG_1",
+    "DWTOKE6jBmz_3",
+    "DWTOKE6jBmz_5",
+    "DVX6fZZDKsh_4",
+    "DG2auqKNHqG_5",
+    "DVX6fZZDKsh_5"
+   ],
+   "source": "DWTOKE6jBmz",
+   "date": "2026-03-25",
+   "isNew": false
+  },
+  {
+   "slug": "muli-penelope",
+   "cat": "mules",
+   "fabric": "leather",
+   "name": {
+    "ru": "Мюлі Penelope"
+   },
+   "price": 4400,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Закриті шкіряні мюлі на підборах 6 см оригінальної форми, з мʼякою устілкою та анатомічним носком."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Висота підборів — 6 см"
+    },
+    {
+     "ru": "Оригінальна форма підборів"
+    },
+    {
+     "ru": "Мʼяка устілка, анатомічна форма носка"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі шкіри"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "Dcxw2INmO75_1",
+      "DdLYlRqDGgF_3",
+      "DdLYlRqDGgF_2",
+      "DdLYlRqDGgF_1",
+      "Dcxw2INmO75_3"
+     ]
+    }
+   ],
+   "photos": [
+    "Dcxw2INmO75_1",
+    "DdLYlRqDGgF_3",
+    "DdLYlRqDGgF_2",
+    "DdLYlRqDGgF_1",
+    "Dcxw2INmO75_3"
+   ],
+   "source": "DdLYlRqDGgF",
+   "date": "2026-09-12",
+   "isNew": true
+  },
+  {
+   "slug": "muli-carla",
+   "cat": "mules",
+   "fabric": "suede",
+   "name": {
+    "ru": "Мюлі Carla"
+   },
+   "price": 3700,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Замшеві мюлі на пласкій підошві з мʼякою устілкою — найзручніша пара на кожен день."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка, анатомічна форма носка"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червоний"
+     },
+     "hex": "#c41b22",
+     "photos": [
+      "DZC89fLDIn0_0",
+      "DaUlxhuDEF4_1",
+      "DaUlxhuDEF4_3",
+      "DaUlxhuDEF4_0"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#8a5527",
+     "photos": [
+      "DKbV4ABN_jH_3",
+      "DI2-Q15turh_2",
+      "DI2-Q15turh_3"
+     ]
+    },
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#6f7457",
+     "photos": [
+      "DKbV4ABN_jH_2",
+      "DI2-Q15turh_1",
+      "DI2-Q15turh_0"
+     ]
+    },
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій"
+     },
+     "hex": "#45628a",
+     "photos": [
+      "DKbV4ABN_jH_4",
+      "DI2-Q15turh_5"
+     ]
+    }
+   ],
+   "photos": [
+    "DZC89fLDIn0_0",
+    "DaUlxhuDEF4_1",
+    "DaUlxhuDEF4_3",
+    "DaUlxhuDEF4_0",
+    "DKbV4ABN_jH_3",
+    "DI2-Q15turh_2",
+    "DI2-Q15turh_3",
+    "DKbV4ABN_jH_2",
+    "DI2-Q15turh_1",
+    "DI2-Q15turh_0",
+    "DKbV4ABN_jH_4",
+    "DI2-Q15turh_5"
+   ],
+   "source": "DaUlxhuDEF4",
+   "date": "2026-07-03",
+   "isNew": false
+  },
+  {
+   "slug": "muli-donna",
+   "cat": "mules",
+   "fabric": "leather",
+   "name": {
+    "ru": "Мюлі Donna"
+   },
+   "price": 3900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Мюлі на підборах 4 см з красивим вирізом і видовженим носочком."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Висота підборів — 4 см"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "bordo",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#6e1621",
+     "photos": [
+      "DL5Pzo-ta8m_4",
+      "DL5Pzo-ta8m_1",
+      "DL5Pzo-ta8m_3",
+      "DL5Pzo-ta8m_5",
+      "DL5Pzo-ta8m_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DKUDD4GNfT-_0",
+      "DLhfnkXNvDo_1",
+      "DLhfnkXNvDo_0",
+      "DLhfnkXNvDo_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DL5Pzo-ta8m_4",
+    "DL5Pzo-ta8m_1",
+    "DL5Pzo-ta8m_3",
+    "DL5Pzo-ta8m_5",
+    "DL5Pzo-ta8m_2",
+    "DKUDD4GNfT-_0",
+    "DLhfnkXNvDo_1",
+    "DLhfnkXNvDo_0",
+    "DLhfnkXNvDo_3"
+   ],
+   "source": "DL5Pzo-ta8m",
+   "date": "2025-07-09",
+   "isNew": false
+  },
+  {
+   "slug": "bosonizhky-martina",
+   "cat": "sandals",
+   "fabric": "leather",
+   "name": {
+    "ru": "Босоніжки Martina"
+   },
+   "price": 3950,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Босоніжки з мʼякої шкіри на легкій підошві-платформі: повномірна і дуже зручна колодка."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Легка підошва"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DbInkRhDNzM_1",
+      "DbInkRhDNzM_3",
+      "DaS2UiCDUxg_2",
+      "DbInkRhDNzM_0",
+      "DbInkRhDNzM_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DbInkRhDNzM_1",
+    "DbInkRhDNzM_3",
+    "DaS2UiCDUxg_2",
+    "DbInkRhDNzM_0",
+    "DbInkRhDNzM_2"
+   ],
+   "source": "DbInkRhDNzM",
+   "date": "2026-07-23",
+   "isNew": false
+  },
+  {
+   "slug": "bosonizhky-sunday",
+   "cat": "sandals",
+   "fabric": "leather_suede",
+   "name": {
+    "ru": "Босоніжки Sunday"
+   },
+   "price": 3750,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Чорні босоніжки зі шкіри та замші на легкій підошві — ширина зручно регулюється липучками."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна мʼяка шкіра та замша"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Регулювання ширини липучками"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DaKFpiujCa4_0",
+      "DaKFpiujCa4_1",
+      "DaKFpiujCa4_2",
+      "DaKFpiujCa4_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DaKFpiujCa4_0",
+    "DaKFpiujCa4_1",
+    "DaKFpiujCa4_2",
+    "DaKFpiujCa4_3"
+   ],
+   "source": "DaKFpiujCa4",
+   "date": "2026-06-29",
+   "isNew": false
+  },
+  {
+   "slug": "bosonizhky-miley",
+   "cat": "sandals",
+   "fabric": "leather",
+   "name": {
+    "ru": "Босоніжки Miley"
+   },
+   "price": 4100,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "lead": {
+    "ru": "Босоніжки на стійких підборах 9 см із платформою 2 см і квадратним носком."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Підбори 9 см, платформа 2 см"
+    },
+    {
+     "ru": "Квадратна форма носка"
+    },
+    {
+     "ru": "Під замовлення пошиємо в іншому кольорі (+10% до ціни, 5–7 робочих днів)"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "fuchsia",
+     "name": {
+      "ru": "Фуксія"
+     },
+     "hex": "#c2207f",
+     "photos": [
+      "DKRI9MdtrId_0",
+      "DLWpy9TNReq_3",
+      "DJLr7egNHV5_1"
+     ]
+    },
+    {
+     "id": "green",
+     "name": {
+      "ru": "Зелений"
+     },
+     "hex": "#22b54a",
+     "photos": [
+      "DLWpy9TNReq_1",
+      "DKRI9MdtrId_1",
+      "DJLr7egNHV5_0"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DJLr7egNHV5_3",
+      "DKRI9MdtrId_2",
+      "DLWpy9TNReq_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DKRI9MdtrId_0",
+    "DLWpy9TNReq_3",
+    "DJLr7egNHV5_1",
+    "DLWpy9TNReq_1",
+    "DKRI9MdtrId_1",
+    "DJLr7egNHV5_0",
+    "DJLr7egNHV5_3",
+    "DKRI9MdtrId_2",
+    "DLWpy9TNReq_2"
+   ],
+   "source": "DLWpy9TNReq",
+   "date": "2025-06-26",
+   "isNew": false
+  },
+  {
+   "slug": "bosonizhky-emma",
+   "cat": "sandals",
+   "fabric": "velour",
+   "name": {
+    "ru": "Босоніжки Emma"
+   },
+   "price": 3650,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Спортивні босоніжки на мʼякій устілці memory foam — у неймовірному синьому велюрі або чорній шкірі."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра або велюр (ворсова шкіра)"
+    },
+    {
+     "ru": "Підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка memory foam"
+    },
+    {
+     "ru": "Є також леопардовий велюр"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Синій велюр"
+     },
+     "hex": "#1f3bd1",
+     "photos": [
+      "DMumHIXNVvx_0",
+      "DMumHIXNVvx_1",
+      "DMumHIXNVvx_2"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорна шкіра"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DLE50l2Nt9o_1",
+      "DLE50l2Nt9o_0",
+      "DLE50l2Nt9o_2"
+     ]
+    }
+   ],
+   "photos": [
+    "DMumHIXNVvx_0",
+    "DMumHIXNVvx_1",
+    "DMumHIXNVvx_2",
+    "DLE50l2Nt9o_1",
+    "DLE50l2Nt9o_0",
+    "DLE50l2Nt9o_2"
+   ],
+   "source": "DLE50l2Nt9o",
+   "date": "2025-07-30",
+   "isNew": false
+  },
+  {
+   "slug": "bosonizhky-emilia",
+   "cat": "sandals",
+   "fabric": "leather",
+   "name": {
+    "ru": "Босоніжки Emilia"
+   },
+   "price": 3600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41"
+   ],
+   "lead": {
+    "ru": "Тонкі ремінці, мʼяка устілка memory foam і легкість — босоніжки на кожен літній день."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Мʼяка устілка memory foam"
+    },
+    {
+     "ru": "Є також чорні та яскраво-сині"
+    },
+    {
+     "ru": "Під замовлення пошиємо в інших кольорах шкіри"
+    },
+    {
+     "ru": "Гарантія, обмін і повернення"
+    },
+    {
+     "ru": "Довжина стопи: 36 — 24,0 см · 37 — 24,5 см · 38 — 25,0 см · 39 — 25,5 см · 40 — 26,0 см · 41 — 26,5 см"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежевий"
+     },
+     "hex": "#b79c86",
+     "photos": [
+      "DLHJ_L_tIKY_1",
+      "DLHJ_L_tIKY_0",
+      "DLHJ_L_tIKY_2",
+      "DLHJ_L_tIKY_3"
+     ]
+    }
+   ],
+   "photos": [
+    "DLHJ_L_tIKY_1",
+    "DLHJ_L_tIKY_0",
+    "DLHJ_L_tIKY_2",
+    "DLHJ_L_tIKY_3"
+   ],
+   "source": "DLHJ_L_tIKY",
+   "date": "2025-06-20",
+   "isNew": false
+  },
+  {
+   "slug": "outlet-adriana-olive",
+   "cat": "outlet",
+   "fabric": "leather",
+   "name": {
+    "ru": "Черевики Adriana, оливкові"
+   },
+   "price": 2075,
+   "old": 4150,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "37"
+   ],
+   "lead": {
+    "ru": "Останній розмір зі знижкою −50%: високі шкіряні черевики Adriana на шнурівці."
+   },
+   "details": [
+    {
+     "ru": "Верх і підклад — натуральна шкіра"
+    },
+    {
+     "ru": "Розмір 37 (24,2–24,5 см)"
+    },
+    {
+     "ru": "Наявність уточнюйте перед замовленням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "olive",
+     "name": {
+      "ru": "Оливковий"
+     },
+     "hex": "#5e6b4a",
+     "photos": [
+      "tg482_0",
+      "tg482_1",
+      "tg482_3",
+      "tg482_2"
+     ]
+    }
+   ],
+   "photos": [
+    "tg482_0",
+    "tg482_1",
+    "tg482_3",
+    "tg482_2"
+   ],
+   "source": "tg482",
+   "date": "2025-11-27",
+   "isNew": false
+  },
+  {
+   "slug": "outlet-adriana-milk",
+   "cat": "outlet",
+   "fabric": "leather",
+   "name": {
+    "ru": "Черевики Adriana, молочні"
+   },
+   "price": 2075,
+   "old": 4150,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "37",
+    "38"
+   ],
+   "lead": {
+    "ru": "Останні розміри зі знижкою −50%: високі черевики Adriana з устілкою з натурального хутра."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра"
+    },
+    {
+     "ru": "Підклад — штучна вовна, устілка з натурального хутра"
+    },
+    {
+     "ru": "37 (24–24,2 см) · 38 (24,5–24,7 см)"
+    },
+    {
+     "ru": "Наявність уточнюйте перед замовленням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#e9e2d3",
+     "photos": [
+      "tg470_0",
+      "tg470_1",
+      "tg470_3",
+      "tg470_2"
+     ]
+    }
+   ],
+   "photos": [
+    "tg470_0",
+    "tg470_1",
+    "tg470_3",
+    "tg470_2"
+   ],
+   "source": "tg470",
+   "date": "2025-11-27",
+   "isNew": false
+  },
+  {
+   "slug": "outlet-cherevyky-hutro",
+   "cat": "outlet",
+   "fabric": "leather",
+   "name": {
+    "ru": "Високі черевики з хутром"
+   },
+   "price": 1725,
+   "old": 3450,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "36",
+    "37"
+   ],
+   "lead": {
+    "ru": "Високі шкіряні черевики зі знижкою −50% — останні пари."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра"
+    },
+    {
+     "ru": "36 (23 см) — на натуральному хутрі, маломірять за рахунок густого хутра"
+    },
+    {
+     "ru": "36 (24 см) і 37 (24,5 см) — на шкірі, не маломірять"
+    },
+    {
+     "ru": "Наявність уточнюйте перед замовленням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "tg486_1",
+      "tg486_3",
+      "tg486_4"
+     ]
+    }
+   ],
+   "photos": [
+    "tg486_1",
+    "tg486_3",
+    "tg486_4"
+   ],
+   "source": "tg486",
+   "date": "2025-11-27",
+   "isNew": false
+  },
+  {
+   "slug": "outlet-cherevyky-mira",
+   "cat": "outlet",
+   "fabric": "leather",
+   "name": {
+    "ru": "Черевики Mira"
+   },
+   "price": 2000,
+   "old": 3390,
+   "sale": true,
+   "parts": [],
+   "sizes": [
+    "36",
+    "40"
+   ],
+   "lead": {
+    "ru": "Шкіряні черевики Mira на шнурівці з рифленою підошвою — останні розміри зі знижкою."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна шкіра"
+    },
+    {
+     "ru": "36 (23,5–23,7 см) — утеплені байкою"
+    },
+    {
+     "ru": "40 (26 см) — шкіряний підклад"
+    },
+    {
+     "ru": "Наявність уточнюйте перед замовленням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "taupe",
+     "name": {
+      "ru": "Пудровий"
+     },
+     "hex": "#a28b7f",
+     "photos": [
+      "tg491_3",
+      "tg491_5",
+      "tg491_0",
+      "tg491_2"
+     ]
+    }
+   ],
+   "photos": [
+    "tg491_3",
+    "tg491_5",
+    "tg491_0",
+    "tg491_2"
+   ],
+   "source": "tg491",
+   "date": "2025-11-27",
+   "isNew": false
+  },
+  {
+   "slug": "outlet-cherevyky-zamsha",
+   "cat": "outlet",
+   "fabric": "suede",
+   "name": {
+    "ru": "Теплі черевики із замші"
+   },
+   "price": 2500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "38"
+   ],
+   "lead": {
+    "ru": "Короткі теплі черевики із замші на шнурівці, всередині — густе натуральне хутро. Лише один розмір."
+   },
+   "details": [
+    {
+     "ru": "Верх — натуральна замша"
+    },
+    {
+     "ru": "Підклад — густе натуральне хутро"
+    },
+    {
+     "ru": "Розмір 38 (25 см)"
+    },
+    {
+     "ru": "Наявність уточнюйте перед замовленням"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричневий"
+     },
+     "hex": "#8a5a2a",
+     "photos": [
+      "tg497_3",
+      "tg497_2",
+      "tg497_4",
+      "tg497_1"
+     ]
+    }
+   ],
+   "photos": [
+    "tg497_3",
+    "tg497_2",
+    "tg497_4",
+    "tg497_1"
+   ],
+   "source": "tg497",
+   "date": "2025-12-16",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "leather": {
+   "ru": "Натуральна шкіра"
+  },
+  "suede": {
+   "ru": "Натуральна замша"
+  },
+  "leather_suede": {
+   "ru": "Шкіра та замша"
+  },
+  "patent": {
+   "ru": "Шкіра та лак"
+  },
+  "velour": {
+   "ru": "Натуральний велюр"
+  },
+  "pony": {
+   "ru": "Шкіра та хутро поні"
+  }
+ },
+ "cats": [
+  {
+   "id": "boots",
+   "name": {
+    "ru": "Черевики та чоботи"
+   },
+   "lead": {
+    "ru": "Осінь-зима 26/27"
+   },
+   "cover": "DRyuQSVDLoM_6"
+  },
+  {
+   "id": "loafers",
+   "name": {
+    "ru": "Лофери та дербі"
+   },
+   "lead": {
+    "ru": "Мʼяка замша і лак"
+   },
+   "cover": "DYBwF7kDOMo_1"
+  },
+  {
+   "id": "flats",
+   "name": {
+    "ru": "Балетки та мері джейн"
+   },
+   "lead": {
+    "ru": "Квадратний мис"
+   },
+   "cover": "DdTM_QejEe4_1"
+  },
+  {
+   "id": "heels",
+   "name": {
+    "ru": "Туфлі та слінгбеки"
+   },
+   "lead": {
+    "ru": "Підбори 4 см"
+   },
+   "cover": "DYeYksVjLvI_1"
+  },
+  {
+   "id": "sneakers",
+   "name": {
+    "ru": "Кросівки та кеди"
+   },
+   "lead": {
+    "ru": "Замша, латекс"
+   },
+   "cover": "DXdwj-pjAoD_0"
+  },
+  {
+   "id": "mules",
+   "name": {
+    "ru": "Мюлі"
+   },
+   "lead": {
+    "ru": "Відкрита пʼята"
+   },
+   "cover": "DaUlxhuDEF4_1"
+  },
+  {
+   "id": "sandals",
+   "name": {
+    "ru": "Босоніжки"
+   },
+   "lead": {
+    "ru": "Літо"
+   },
+   "cover": "DbInkRhDNzM_1"
+  },
+  {
+   "id": "outlet",
+   "name": {
+    "ru": "Outlet"
+   },
+   "lead": {
+    "ru": "Останні розміри зі знижкою"
+   },
+   "cover": "tg482_0"
+  }
+ ],
+ "ed": {
+  "Df2LefvjEou_0": [
+   1400,
+   1867
+  ],
+  "DSZcxPDjCnO_0": [
+   1400,
+   1867
+  ],
+  "DRyuQSVDLoM_5": [
+   1400,
+   1798
+  ],
+  "DdJPFLaDJc3_4": [
+   1400,
+   1867
+  ],
+  "DYBwF7kDOMo_8": [
+   1400,
+   1866
+  ],
+  "DW54AC5jDP0_1": [
+   1400,
+   1867
+  ],
+  "DZ6nzPxjA2d_6": [
+   1400,
+   1867
+  ],
+  "Dd0rJhlDKiG_0": [
+   1400,
+   1866
+  ],
+  "DXoFDiXDK6x_0": [
+   1400,
+   1867
+  ],
+  "DK9KQ15tWf8_2": [
+   1400,
+   1867
+  ],
+  "DK9KQ15tWf8_9": [
+   1400,
+   1867
+  ],
+  "DK9KQ15tWf8_13": [
+   1400,
+   1867
+  ],
+  "DK9KQ15tWf8_15": [
+   1400,
+   1867
+  ],
+  "DK9KQ15tWf8_5": [
+   1400,
+   1867
+  ],
+  "DW3KacgDNbs_0": [
+   1400,
+   1867
+  ],
+  "DdTM_QejEe4_1": [
+   1400,
+   1867
+  ],
+  "DQLi_M0DHuu_2": [
+   1400,
+   1867
+  ],
+  "DLhfnkXNvDo_3": [
+   1400,
+   1867
+  ],
+  "DbInkRhDNzM_2": [
+   1400,
+   1865
+  ],
+  "Dd3FqWXjA0-_3": [
+   1400,
+   1867
+  ]
+ }
+}
