@@ -14,7 +14,7 @@
   favicon «M» + link preview in Playfair.
 
 ## Not done yet
-- Not on GitHub / Vercel.
+- Live: https://mias-shoes.vercel.app (Vercel project mias-shoes, vladgogal; mias.vercel.app is someone else's). GitHub: https://github.com/plvn-code/mias (public). Redeploy: `~/Desktop/_ig/ship.sh mias mias mias-shoes`. noindex until the real domain.
 
 ## Questions for the client
 1. Logo — we set «MIAS» in Playfair Display (like the label on the insole). Send the logo file if there is one.
